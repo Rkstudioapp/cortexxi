@@ -98,7 +98,7 @@
   updateProgress();
 
   // 5. Outbound affiliate click tracking (GA4 safe check)
-  var affiliateLinks = document.querySelectorAll('a[href*="hop.clickbank.net"]');
+  var affiliateLinks = document.querySelectorAll('a[href*="zencortex24.com/c/order-now.php"]');
   affiliateLinks.forEach(function (link) {
     link.addEventListener('click', function () {
       if (typeof window.gtag === 'function') {
